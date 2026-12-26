@@ -29,7 +29,8 @@
 5. Конец программы.
 ## Блок-схема
 
-<img width="922" height="472" alt="image" src="https://github.com/user-attachments/assets/882aa4b3-72b5-4924-a90b-35407fc12944" />
+<img width="690" height="852" alt="image" src="https://github.com/user-attachments/assets/d2d7990b-e2c4-46df-bd25-49e53961d7e6" />
+
 
 ## 2. Реализация программы
 ```c
